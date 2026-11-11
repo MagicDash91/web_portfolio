@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from "react"
 import Image from "next/image"
 import Link from "next/link"
+import EmailCta from "@/components/EmailCta"
 import {
   motion,
   useInView,
@@ -1072,14 +1073,15 @@ export default function Home() {
                   {[
                     { label: "GH", href: "https://github.com/MagicDash91/ML-Engineering-Project" },
                     { label: "LI", href: "https://www.linkedin.com/in/michael-wiryaseputra/" },
-                    { label: "EMAIL", href: "mailto:michwirja@gmail.com" },
+                    // In-page jump to #contact (mailto: silently fails without a default mail app)
+                    { label: "EMAIL", href: "#contact" },
                   ].map(({ label, href }, i) => (
                     <span key={label} className="flex items-center gap-5">
                       {i > 0 && <span className="w-px h-3 bg-white/20" />}
                       <a
                         href={href}
                         target={label !== "EMAIL" ? "_blank" : undefined}
-                        rel="noopener noreferrer"
+                        rel={label !== "EMAIL" ? "noopener noreferrer" : undefined}
                         className="text-[11px] font-bold text-white/45 hover:text-white tracking-widest uppercase transition-colors duration-200"
                       >
                         {label}
@@ -1849,6 +1851,9 @@ export default function Home() {
                   </svg>
                   Download Resume
                 </motion.a>
+              </div>
+              <div className="mt-8">
+                <EmailCta primary={false} subject="Working together" center />
               </div>
             </motion.div>
           </div>

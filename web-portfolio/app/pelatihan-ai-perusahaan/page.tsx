@@ -1,13 +1,14 @@
 import Link from "next/link"
 import Image from "next/image"
 import type { Metadata } from "next"
+import EmailCta from "@/components/EmailCta"
 
 const SITE_URL = "https://michaelwiryaseputra.com"
 const PATH = "/pelatihan-ai-perusahaan"
 const PAGE_URL = `${SITE_URL}${PATH}`
 const LAST_UPDATED_ISO = "2026-11-02"
 const LAST_UPDATED_ID = "2 November 2026"
-const CONTACT_MAIL = "mailto:michwirja@gmail.com?subject=Pelatihan%20AI%20untuk%20Perusahaan"
+const MAIL_SUBJECT = "Pelatihan AI untuk Perusahaan"
 
 export const metadata: Metadata = {
   title: { absolute: "Corporate AI Training Indonesia — Michael Wiryaseputra" },
@@ -301,18 +302,10 @@ export default function CorporateTrainingPage() {
           Tatap muka di Semarang dan Jawa Tengah, tatap muka di kota lain seperti Jakarta, Bandung, dan Surabaya
           (dengan biaya tambahan), atau online untuk tim di seluruh Indonesia, dalam Bahasa Indonesia atau English.
         </p>
-        <div className="flex flex-wrap gap-3 mb-6">
-          <a
-            href={CONTACT_MAIL}
-            className="px-5 py-2.5 rounded-full bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold transition-colors"
-          >
-            Diskusikan pelatihan
-          </a>
-          <Link
-            href="/#experience"
-            className="px-5 py-2.5 rounded-full border border-white/20 hover:border-white/40 text-white text-sm font-semibold transition-colors"
-          >
-            Lihat pengalaman lengkap
+        <div className="mb-6">
+          <EmailCta label="Diskusikan pelatihan" subject={MAIL_SUBJECT} lang="id" />
+          <Link href="/#experience" className={`inline-block mt-3 text-sm ${extLink}`}>
+            Lihat pengalaman lengkap →
           </Link>
         </div>
         <p className="text-xs text-slate-500">
@@ -534,12 +527,7 @@ export default function CorporateTrainingPage() {
         <p className="text-slate-300 mb-6 leading-relaxed">
           Ceritakan jumlah peserta, latar belakang tim, dan tujuan pelatihan. Materi akan disusun sesuai kebutuhan.
         </p>
-        <a
-          href={CONTACT_MAIL}
-          className="inline-block px-6 py-3 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-semibold transition-colors"
-        >
-          Email Michael
-        </a>
+        <EmailCta label="Email Michael" subject={MAIL_SUBJECT} lang="id" size="lg" center />
       </section>
     </main>
   )

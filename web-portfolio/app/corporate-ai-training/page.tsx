@@ -1,6 +1,7 @@
 import Link from "next/link"
 import Image from "next/image"
 import type { Metadata } from "next"
+import EmailCta from "@/components/EmailCta"
 
 const SITE_URL = "https://michaelwiryaseputra.com"
 const PATH = "/corporate-ai-training"
@@ -8,7 +9,7 @@ const PAGE_URL = `${SITE_URL}${PATH}`
 const ID_PATH = "/pelatihan-ai-perusahaan"
 const LAST_UPDATED_ISO = "2026-11-11"
 const LAST_UPDATED_EN = "11 November 2026"
-const CONTACT_MAIL = "mailto:michwirja@gmail.com?subject=Corporate%20AI%20Training"
+const MAIL_SUBJECT = "Corporate AI Training"
 
 const TITLE = "Corporate AI Training: Indonesia & Asia — Michael Wiryaseputra"
 const DESCRIPTION =
@@ -302,18 +303,10 @@ export default function CorporateTrainingEnPage() {
           LangGraph in Python). Delivered live online for teams anywhere in the world, on-site in Indonesia, or
           on-site abroad by arrangement.
         </p>
-        <div className="flex flex-wrap gap-3 mb-6">
-          <a
-            href={CONTACT_MAIL}
-            className="px-5 py-2.5 rounded-full bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold transition-colors"
-          >
-            Discuss a training
-          </a>
-          <Link
-            href="/#experience"
-            className="px-5 py-2.5 rounded-full border border-white/20 hover:border-white/40 text-white text-sm font-semibold transition-colors"
-          >
-            Full experience
+        <div className="mb-6">
+          <EmailCta label="Discuss a training" subject={MAIL_SUBJECT} />
+          <Link href="/#experience" className={`inline-block mt-3 text-sm ${extLink}`}>
+            See full experience →
           </Link>
         </div>
         <p className="text-xs text-slate-500">
@@ -492,12 +485,7 @@ export default function CorporateTrainingEnPage() {
           Share the number of participants, your team&apos;s background, your time zone, and your goals. The
           training will be tailored to your needs.
         </p>
-        <a
-          href={CONTACT_MAIL}
-          className="inline-block px-6 py-3 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-semibold transition-colors"
-        >
-          Email Michael
-        </a>
+        <EmailCta label="Email Michael" subject={MAIL_SUBJECT} size="lg" center />
       </section>
     </main>
   )
