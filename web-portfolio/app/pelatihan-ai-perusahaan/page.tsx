@@ -13,7 +13,13 @@ export const metadata: Metadata = {
   title: { absolute: "Corporate AI Training Indonesia — Michael Wiryaseputra" },
   description:
     "Pelatihan AI untuk perusahaan dari Semarang, Indonesia: Generative AI untuk kerja lebih cepat, LangChain, dan LangGraph. Level pemula hingga teknis.",
-  alternates: { canonical: PAGE_URL },
+  alternates: {
+    canonical: PAGE_URL,
+    languages: {
+      id: PAGE_URL,
+      en: `${SITE_URL}/corporate-ai-training`,
+    },
+  },
   openGraph: {
     type: "website",
     url: PAGE_URL,
@@ -511,6 +517,13 @@ export default function CorporateTrainingPage() {
           <a href="mailto:michwirja@gmail.com" className={extLink}>
             michwirja@gmail.com
           </a>
+          .
+        </p>
+        <p className="text-slate-400 leading-relaxed mt-3">
+          Training a team outside Indonesia?{" "}
+          <Link href="/corporate-ai-training" hrefLang="en" className={extLink}>
+            See the full English page: corporate AI training for teams worldwide
+          </Link>
           .
         </p>
       </section>

@@ -366,6 +366,8 @@ const professionalServiceLd = {
   areaServed: [
     { "@type": "Country", name: "Indonesia" },
     { "@type": "AdministrativeArea", name: "Central Java" },
+    { "@type": "Place", name: "Southeast Asia" },
+    { "@type": "Place", name: "Worldwide (remote)" },
   ],
   address: {
     "@type": "PostalAddress",
@@ -400,7 +402,8 @@ const professionalServiceLd = {
         name: "Corporate AI Training & Workshops",
         serviceType: "Corporate AI training",
         description:
-          "Customized corporate AI workshops covering LLM applications, agentic AI, RAG systems, and responsible AI deployment.",
+          "Customized corporate AI workshops covering LLM applications, agentic AI, RAG systems, and responsible AI deployment. Delivered in English or Bahasa Indonesia, on-site in Indonesia or live online for teams worldwide.",
+        url: `${SITE_URL}/corporate-ai-training`,
         provider: { "@id": `${SITE_URL}/#person` },
       },
     },
