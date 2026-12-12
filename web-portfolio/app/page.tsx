@@ -75,7 +75,7 @@ const FAQ_ITEMS: { q: string; a: string; lang?: string }[] = [
   },
   {
     q: "Does Michael Wiryaseputra do corporate AI training?",
-    a: "Yes. Michael delivers corporate AI training and workshops for companies and institutions, including agentic-AI training for Bank Jateng. Corporate sessions cover building practical LLM and agentic AI applications, RAG systems, and responsible AI deployment, customized to the organization's data and use cases.",
+    a: "Yes. Michael delivers corporate AI training and workshops for companies and institutions: Agentic AI training for Bank Jateng (September 2025, multi-agent systems with LangChain and LangGraph, RAG pipelines, tool execution, memory and LLMOps) and an Introduction to AI session for Telkom Semarang × Diskominfo Kabupaten Tegal (October 2026, using Generative AI for apps, posters and reports, structured prompting, and which sensitive data never to send to AI). Corporate sessions cover building practical LLM and agentic AI applications, RAG systems, and responsible AI deployment, customized to the organization's data and use cases.",
   },
   {
     q: "What is Michael Wiryaseputra's background and education?",
@@ -1222,6 +1222,22 @@ export default function Home() {
                 Why teams and learners choose to work with me as an AI/ML engineer and trainer
               </p>
             </motion.div>
+
+            {/* Profile photo — real headshot, visible to people and crawlers (the hero/nav keep ax.jpg) */}
+            <figure className="flex flex-col sm:flex-row items-center gap-6 mb-12 p-6 rounded-2xl border border-white/10 bg-[#050b13]/90 max-w-2xl mx-auto">
+              <Image
+                src="/michael-wiryaseputra.jpg"
+                alt="Michael Wiryaseputra, AI/ML Engineer & Bootcamp Trainer based in Semarang, Indonesia"
+                width={140}
+                height={140}
+                className="rounded-full object-cover ring-2 ring-indigo-500/30 shrink-0"
+              />
+              <figcaption className="text-center sm:text-left">
+                <span className="block text-xl font-bold text-white">Michael Wiryaseputra</span>
+                <span className="block text-indigo-300 mt-1">AI/ML Engineer &amp; Bootcamp Trainer</span>
+                <span className="block text-sm text-slate-400 mt-1">Semarang, Jawa Tengah, Indonesia</span>
+              </figcaption>
+            </figure>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {DIFFERENTIATORS.map((d, i) => (

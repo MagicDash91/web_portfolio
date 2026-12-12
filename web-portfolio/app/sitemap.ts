@@ -12,6 +12,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 1,
+      images: [
+        `${SITE_URL}/michael-wiryaseputra.jpg`,
+        `${SITE_URL}/michael-wiryaseputra-portrait.jpg`,
+        `${SITE_URL}/michael-wiryaseputra-formal.jpg`,
+      ],
     },
     {
       url: `${SITE_URL}/pelatihan-ai-perusahaan`,

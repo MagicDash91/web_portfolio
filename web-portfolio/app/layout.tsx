@@ -55,10 +55,10 @@ export const metadata: Metadata = {
     siteName: "Michael Wiryaseputra Portfolio",
     images: [
       {
-        url: "/ax.jpg",
-        width: 800,
-        height: 800,
-        alt: "Michael Wiryaseputra",
+        url: "/michael-wiryaseputra-og.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Michael Wiryaseputra — AI/ML Engineer & Bootcamp Trainer, Semarang, Indonesia",
       },
     ],
   },
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     title: "Michael Wiryaseputra — AI/ML Engineer & Bootcamp Trainer",
     description:
       "Portfolio of Michael Wiryaseputra — AI/ML Engineer & bootcamp trainer who has trained Bank Jateng and Diskominfo Tegal teams in Generative AI and Agentic AI.",
-    images: ["/ax.jpg"],
+    images: ["/michael-wiryaseputra-og.jpg"],
   },
   robots: {
     index: true,
@@ -95,7 +95,29 @@ const jsonLd = {
   alternateName: ["Michael W. Wiryaseputra", "MagicDash91"],
   url: SITE_URL,
   mainEntityOfPage: `${SITE_URL}/#website`,
-  image: `${SITE_URL}/ax.jpg`,
+  image: [
+    {
+      "@type": "ImageObject",
+      url: `${SITE_URL}/michael-wiryaseputra.jpg`,
+      width: 800,
+      height: 800,
+      caption: "Michael Wiryaseputra — AI/ML Engineer & Bootcamp Trainer, Semarang, Indonesia",
+    },
+    {
+      "@type": "ImageObject",
+      url: `${SITE_URL}/michael-wiryaseputra-portrait.jpg`,
+      width: 500,
+      height: 500,
+      caption: "Michael Wiryaseputra, AI/ML Engineer & Bootcamp Trainer",
+    },
+    {
+      "@type": "ImageObject",
+      url: `${SITE_URL}/michael-wiryaseputra-formal.jpg`,
+      width: 300,
+      height: 302,
+      caption: "Michael Wiryaseputra, formal portrait",
+    },
+  ],
   jobTitle: ["AI/ML Engineer", "Bootcamp Trainer"],
   description:
     "Indonesian AI/ML Engineer and bootcamp trainer based in Semarang. He has delivered corporate AI training for Bank Jateng (building Agentic AI systems with LangChain and LangGraph) and an Introduction to AI session for Telkom Semarang × Diskominfo Kabupaten Tegal. Builds end-to-end AI systems — LLM applications, RAG pipelines, and ML models with LangChain, LangGraph, and FastAPI — and teaches AI/ML, RAG, and LLMOps. CS graduate of Soegijapranata Catholic University with 7 published ML research papers.",
@@ -360,7 +382,7 @@ const professionalServiceLd = {
   description:
     "AI/ML engineering and AI training services — Generative AI, Agentic AI, RAG, and LLMOps — by Michael Wiryaseputra, an AI trainer and educator based in Semarang, Indonesia. Available for bootcamp training, corporate workshops, and AI system development.",
   url: SITE_URL,
-  image: `${SITE_URL}/ax.jpg`,
+  image: `${SITE_URL}/michael-wiryaseputra.jpg`,
   email: "michwirja@gmail.com",
   founder: { "@id": `${SITE_URL}/#person` },
   areaServed: [

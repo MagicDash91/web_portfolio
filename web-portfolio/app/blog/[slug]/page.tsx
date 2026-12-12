@@ -140,7 +140,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
     dateModified: post.date,
     inLanguage: ["en", "id"],
     keywords: post.tags.join(", "),
-    image: `${SITE_URL}/ax.jpg`,
+    image: `${SITE_URL}/michael-wiryaseputra-og.jpg`,
     author: { "@id": `${SITE_URL}/#person` },
     publisher: { "@id": `${SITE_URL}/#person` },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
